@@ -170,7 +170,7 @@ interactive_map <- tm_shape(pop.density, name = "Population Density") +
                    "BEGIN_LOCATION", "DEATHS_DIRECT", "INJURIES_DIRECT",
                    "DAMAGE_PROPERTY_NUM", "DAMAGE_CROPS_NUM")
   ) + 
-  tm_basemap("CartoDB.Positron")
+  tm_basemap("https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png?key=cb1_4wc9_1_307fea6fe263543d682d4eed")
 
 tmap_save(interactive_map, here("Outputs", "map.html"))
 
