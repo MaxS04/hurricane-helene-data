@@ -30,4 +30,4 @@ Project.R - Initial project file that was used for the earlier maps and testing
 
 Mapping.R - Script that reads all of the data and builds and fills an HTML map dashboard
 
-CensusData.R - Retrieves and saves census data to the Outputs folder. 
+CensusData.R - Retrieves and saves census data to the Outputs folder.
